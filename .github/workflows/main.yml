@@ -70,5 +70,7 @@ jobs:
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
-          name: noor-quran-apk
+          name: noor-quran-apk.github/
+  workflows/
+    build-apk.yml
           path: android/app/build/outputs/apk/debug/app-debug.apk
